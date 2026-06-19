@@ -1,0 +1,29 @@
+{
+  "professions": [
+    { "id": 1, "name": "Desenvolvedor de Software" },
+    { "id": 2, "name": "Designer de Interface (UI/UX)" },
+    { "id": 3, "name": "Gerente de Projetos" },
+    { "id": 4, "name": "Engenheiro de Dados" },
+    { "id": 5, "name": "Analista de Qualidade (QA)" },
+    { "id": 6, "name": "DevOps Engineer" },
+    { "id": 7, "name": "Arquiteto de Soluções" }
+  ],
+  "ceps": [
+    {
+      "id": "1",
+      "cep": "01001000",
+      "logradouro": "Praça da Sé",
+      "bairro": "Sé",
+      "localidade": "São Paulo",
+      "uf": "SP"
+    },
+    {
+      "id": "2",
+      "cep": "20040002",
+      "logradouro": "Avenida Rio Branco",
+      "bairro": "Centro",
+      "localidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  ]
+}
